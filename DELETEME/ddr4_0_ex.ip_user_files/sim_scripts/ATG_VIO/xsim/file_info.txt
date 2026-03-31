@@ -1,0 +1,2 @@
+ATG_VIO.vhd,vhdl,xil_defaultlib,../../../../ddr4_0_ex.gen/sources_1/ip/ATG_VIO/sim/ATG_VIO.vhd,incdir="../../../../../../../../opt/fpga/amd/2025.2/data/rsb/busdef"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ATG_VIO/hdl/verilog"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ATG_VIO/hdl"
+glbl.v,Verilog,xil_defaultlib,glbl.v

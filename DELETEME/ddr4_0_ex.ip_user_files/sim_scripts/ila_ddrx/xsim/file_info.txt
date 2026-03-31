@@ -1,0 +1,2 @@
+ila_ddrx.vhd,vhdl,xil_defaultlib,../../../../ddr4_0_ex.gen/sources_1/ip/ila_ddrx/sim/ila_ddrx.vhd,incdir="../../../../../../../../opt/fpga/amd/2025.2/data/rsb/busdef"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ila_ddrx/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

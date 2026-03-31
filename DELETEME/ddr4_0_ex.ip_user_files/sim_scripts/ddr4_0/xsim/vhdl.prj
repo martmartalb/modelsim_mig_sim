@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../ddr4_0_ex.gen/sources_1/ip/ddr4_0/ddr4_0_sim_netlist.vhdl" \
+
+# Do not sort compile order
+nosort

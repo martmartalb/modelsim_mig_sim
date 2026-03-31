@@ -1,0 +1,2 @@
+ddr4_0_sim_netlist.vhdl,vhdl,xil_defaultlib,../../../../ddr4_0_ex.gen/sources_1/ip/ddr4_0/ddr4_0_sim_netlist.vhdl,incdir="../../../../../../../../opt/fpga/amd/2025.2/data/rsb/busdef"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ddr4_0/ip_1/rtl/map"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ddr4_0/rtl/ip_top"incdir="../../../../ddr4_0_ex.gen/sources_1/ip/ddr4_0/rtl/cal"
+glbl.v,Verilog,xil_defaultlib,glbl.v
